@@ -1,0 +1,15 @@
+Welcome to the Discarta wiki!
+
+Basic Work in Progress:
+
+* -Get layout/projections working in a scrollviewer-
+* Create shape file loader and shape file Lucene index
+* Draw from shape files
+* Create imagery file tiler/loader
+* Draw from shape files and imagery
+* Add caching tile managers
+* Finish virtualize MapLayers so only shapes in view are actually loaded
+* Add touch gestures/mouse behaviors to navigate map
+* Add special features/modal behaviors such as measurement tools
+
+The working map will only interact with the spacial Lucene index and the file system.  The loader utilities will handle preparing the data.  This allows for simple read-once behavior when users want an offline map, but don't want to allow ad-hoc map loading.  The general idea is that the actual work of preparing map data will be in a library, with a separate project to provide a UI to that library.  That allows me to provide an easy tool to work with, and still allows app developers to load map data from within their application for the user base that needs ad-hoc map loading.
