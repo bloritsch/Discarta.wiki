@@ -3,8 +3,8 @@ Welcome to the Discarta wiki!
 Basic Work in Progress:
 
 * [x] Get layout/projections working in a scrollviewer
-* [ ] Create shape file loader and shape file Lucene index
-* [ ] Draw from shape files
+* [ ] Create shape file loader(#2) and shape file Lucene index(#1)
+* [ ] Draw from shape files (#3)
 * [ ] Create imagery file tiler/loader
 * [ ] Draw from shape files and imagery
 * [ ] Add caching tile managers
