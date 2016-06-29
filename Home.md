@@ -2,7 +2,7 @@ Welcome to the Discarta wiki!
 
 Basic Work in Progress:
 
-* -Get layout/projections working in a scrollviewer-
+* ~Get layout/projections working in a scrollviewer~
 * Create shape file loader and shape file Lucene index
 * Draw from shape files
 * Create imagery file tiler/loader
