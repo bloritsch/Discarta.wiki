@@ -3,10 +3,10 @@ Welcome to the Discarta wiki!
 Basic Work in Progress:
 
 * [x] Get layout/projections working in a scrollviewer
-* [ ] Create [shape file loader](https://github.com/bloritsch/Discarta/issues/2) and [shape file Lucene index](https://github.com/bloritsch/Discarta/issues/1)
-* [ ] [Draw from shape files](https://github.com/bloritsch/Discarta/issues/3)
-* [ ] Create imagery file tiler/loader
-* [ ] Draw from shape files and imagery
+* [ ] Create shape file loader [#2](https://github.com/bloritsch/Discarta/issues/2) and shape file Lucene index [#1](https://github.com/bloritsch/Discarta/issues/1)
+* [ ] Draw from shape files [#3](https://github.com/bloritsch/Discarta/issues/3)
+* [ ] Create imagery file tiler/loader [#4](https://github.com/bloritsch/Discarta/issues/4)
+* [ ] Draw from imagery underneath shape files [#5](https://github.com/bloritsch/Discarta/issues/5)
 * [ ] Add caching tile managers
 * [ ] Finish virtualize MapLayers so only shapes in view are actually loaded
 * [ ] Add touch gestures/mouse behaviors to navigate map
