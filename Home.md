@@ -7,8 +7,8 @@ Basic Work in Progress:
 * [ ] Draw from shape files [#3](https://github.com/bloritsch/Discarta/issues/3)
 * [ ] Create imagery file tiler/loader [#4](https://github.com/bloritsch/Discarta/issues/4)
 * [ ] Draw from imagery underneath shape files [#5](https://github.com/bloritsch/Discarta/issues/5)
-* [ ] Add caching tile managers
-* [ ] Finish virtualize MapLayers so only shapes in view are actually loaded
+* [ ] Add caching tile managers [#6](https://github.com/bloritsch/Discarta/issues/6)
+* [ ] Finish virtualize MapLayers so only shapes in view are actually loaded [#7](https://github.com/bloritsch/Discarta/issues/7)
 * [ ] Add touch gestures/mouse behaviors to navigate map
 * [ ] Add special features/modal behaviors such as measurement tools
 
